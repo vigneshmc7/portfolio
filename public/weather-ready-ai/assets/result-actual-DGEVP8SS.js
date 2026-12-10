@@ -1,0 +1,1 @@
+const a=!0,e="Logged 88 covers for 2026-12-08. Learning streams updated.",s={serviceDate:"2026-12-08",realizedTotalCovers:88,learned:!0,evaluated:!0,noteCaptured:!1,correctionStaged:!1},t={success:!0,message:e,data:s};export{s as data,t as default,e as message,a as success};

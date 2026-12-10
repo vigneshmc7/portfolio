@@ -14,9 +14,10 @@ interface Props {
   standfirst: string;
   snapshot: SnapshotItem[];
   boundary?: string;
+  demo?: { href: string; label: string };
   nav: NavItem[];
 }
-const { route, title, description, context, h1, standfirst, snapshot, boundary, nav } = Astro.props;
+const { route, title, description, context, h1, standfirst, snapshot, boundary, demo, nav } = Astro.props;
 ---
 <Base route={route} title={title} description={description}>
   <article class="container story">
@@ -31,6 +32,7 @@ const { route, title, description, context, h1, standfirst, snapshot, boundary, 
       </dl>
         {boundary && <p class="boundary">{boundary}</p>}
       </div>
+      {demo && <p class="story-demo"><a class="primary-link" href={demo.href}>{demo.label}</a></p>}
     </header>
 
     <div class="story-body">

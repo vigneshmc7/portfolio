@@ -16,11 +16,15 @@ export interface Project {
   contribution: string;
   result: string;
   limitation?: string;
+  demoHref?: string;
+  demoText?: string;
 }
 
-const previews: Record<string, Pick<Project, 'category' | 'detail' | 'contribution' | 'result' | 'limitation'>> = {
+const previews: Record<string, Pick<Project, 'category' | 'detail' | 'contribution' | 'result' | 'limitation' | 'demoHref' | 'demoText'>> = {
   'weather-ready': {
     category: 'analytics',
+    demoHref: '/weather-ready-ai/',
+    demoText: 'Try the demo',
     detail: 'Original screens show the forecast range and a form for closures, patio limits, and private events.',
     contribution: 'I built a prototype for restaurant managers to estimate dinner demand, understand the forecast and record service changes and feedback. Interviews about lead times and operating needs informed the workflow; I connected forecasting, explanations and stored context.',
     result: 'A working graduate prototype combining demand forecasts with an AI conversation. Restaurant pilot outcomes and sustained adoption remain unmeasured.',

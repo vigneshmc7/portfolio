@@ -8,6 +8,7 @@ export const chapters = [
     links: [
       { href: '/work/energy-market-entry/', label: 'Read the market-entry case' },
       { href: '/work/weather-ready/', label: 'Read the Weather-Ready story' },
+      { href: '/weather-ready-ai/', label: 'Try the Weather-Ready demo' },
     ],
   },
   {

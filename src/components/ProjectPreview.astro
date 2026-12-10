@@ -21,5 +21,6 @@ const { project } = Astro.props;
     <a class="primary-link preview-story" href={project.href}>
       {project.linkText}<Icon name="arrow" />
     </a>
+    {project.demoHref && <a class="text-link preview-demo" href={project.demoHref}>{project.demoText}</a>}
   </div>
 </template>

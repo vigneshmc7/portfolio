@@ -1,0 +1,1 @@
+const s=!0,e="Saved the operating plan for 2026-12-11 as private event or buyout. Expected reduction set to 30%. Forecasts refreshed.",t={serviceDate:"2026-12-11",serviceState:"private_event_or_buyout",plannedTotalCovers:null,estimatedReductionPct:30,ranRefresh:!0},a={success:!0,message:e,data:t};export{t as data,a as default,e as message,s as success};
