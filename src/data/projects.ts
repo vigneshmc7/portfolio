@@ -65,13 +65,13 @@ const previews: Record<string, Pick<Project, 'category' | 'detail' | 'contributi
 
 export const projects: Project[] = [
   {
-    slug: 'dow', context: 'Dow', title: 'Moving 15 Dow sites onto a new maintenance system',
-    summary: 'I led the migration of 15 sites and 30,000 assets to a new maintenance system (GE APM).',
+    slug: 'dow', context: 'Dow', title: 'Moving 15 Dow plants onto a new maintenance system',
+    summary: 'I led the migration of 15 plants and 30,000 assets to a new maintenance system (GE APM).',
     capability: 'Program management · Process improvement',
     status: 'Industrial operations · Completed migration', href: '/work/dow/', linkText: 'Read the Dow story',
     category: 'leadership', mini: 'dow',
-    detail: 'Leadership had planned five phases, each with its own setup and tracking. I proposed two: a three-site pilot to prove the process, then the other 12 sites together.',
-    contribution: 'I designed the review each site used to verify its data before switching over. I kept about 50 stakeholders on schedule without authority over their budgets.',
+    detail: 'Leadership had planned five phases, each with its own setup and tracking. I proposed two: a three-plant pilot to prove the process, then the other 12 plants together.',
+    contribution: 'I designed the review each plant used to verify its data before switching over. I kept about 50 stakeholders on schedule without authority over their budgets.',
     result: 'We finished in December 2023, a year ahead of plan. The program delivered $3M in cost avoidance.',
   },
   ...['energy', 'services', 'weather-ready', 'hmda', 'nba', 'baja'].map(slug => {

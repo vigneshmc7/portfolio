@@ -7,19 +7,19 @@ import RowsFigure from '../../../components/RowsFigure.astro';
 ---
 <Story
   route="dow"
-  title="Moving 15 Dow sites onto a new maintenance system · Vignesh Mayandia Chandran"
-  description="A Dow program management case: moving 15 sites onto a new maintenance system, starting with a three-site pilot."
+  title="Moving 15 Dow plants onto a new maintenance system · Vignesh Mayandia Chandran"
+  description="A Dow program management case: moving 15 plants onto a new maintenance system, starting with a three-plant pilot."
   context="Dow / Program management"
-  h1="Moving 15 Dow sites onto a new maintenance system"
-  standfirst="Dow needed to replace the system that held equipment inspection and maintenance data for its sites. I led the migration of 15 sites and 30,000 assets to the new system, and we finished a year ahead of plan."
+  h1="Moving 15 Dow plants onto a new maintenance system"
+  standfirst="Dow needed to replace the system that held equipment inspection and maintenance data for its plants. I led the migration of 15 plants and 30,000 assets to the new system, and we finished a year ahead of plan."
   snapshot={[
-    { label: 'My role', value: 'Technical program manager: rollout planning, records review, progress reporting and site coordination.' },
+    { label: 'My role', value: 'Technical program manager: rollout planning, records review, progress reporting and plant coordination.' },
     { label: 'Working context', value: 'A funded engineering program involving plant teams with separate priorities and resources.' },
   ]}
   nav={[
     { href: '#context', label: 'Business stakes' },
     { href: '#rollout-decision', label: 'Rollout decision' },
-    { href: '#review-workflow', label: 'Site validation' },
+    { href: '#review-workflow', label: 'Plant validation' },
     { href: '#coordination', label: 'Decisions and reporting' },
     { href: '#outcome', label: 'Outcome' },
   ]}
@@ -28,37 +28,37 @@ import RowsFigure from '../../../components/RowsFigure.astro';
     <h2 class="section-title" id="context-title">Replacing a system used for inspection planning</h2>
     <div class="prose">
       <p>The retiring system held information used to plan equipment inspections and maintenance. Moving that information meant working with site teams to check the recorded operating conditions and close data gaps, as well as preparing it for the replacement system.</p>
-      <p>As program manager, I organized the records review and coordination across sites. Each plant controlled its own resources and priorities; I had no authority over site budgets or reporting lines. The rollout depended on site support and a review process that people could fit around their operating responsibilities.</p>
+      <p>As program manager, I organized the records review and coordination across plants. Each plant controlled its own resources and priorities; I had no authority over plant budgets or reporting lines. The rollout depended on plant support and a review process that people could fit around their operating responsibilities.</p>
     </div>
   </section>
 
   <section id="rollout-decision" aria-labelledby="rollout-title">
-    <h2 class="section-title" id="rollout-title">A three-site pilot before the remaining 12 sites</h2>
+    <h2 class="section-title" id="rollout-title">A three-plant pilot before the remaining 12 plants</h2>
     <div class="prose">
-      <p>Leadership initially recommended five phases. I proposed two: a pilot at three sites to test the review process, followed by the remaining 12 sites together.</p>
-      <p>Each phase required another round of setup and tracking. The pilot would establish the process before the remaining sites used it. I built support with site counterparts and internal leadership, who helped present the proposal to operations leadership.</p>
+      <p>Leadership initially recommended five phases. I proposed two: a pilot at three plants to test the review process, followed by the remaining 12 plants together.</p>
+      <p>Each phase required another round of setup and tracking. The pilot would establish the process before the remaining plants used it. I built support with site counterparts and internal leadership, who helped present the proposal to operations leadership.</p>
     </div>
 
-    <FigurePanel id="rollout-figure" title="From five phases to two" caption="Diagram of the initial proposal and the rollout used. Block widths do not represent time, effort or cost." textEquivalent="The initial proposal had five phases. The rollout used a three-site pilot followed by the remaining 12 sites together.">
+    <FigurePanel id="rollout-figure" title="From five phases to two" caption="Diagram of the initial proposal and the rollout used. Block widths do not represent time, effort or cost." textEquivalent="The initial proposal had five phases. The rollout used a three-plant pilot followed by the remaining 12 plants together.">
       <div class="plan-group plan-proposed">
         <p class="plan-label">Initial proposal: five phases</p>
         <ol class="phases">
           {[1, 2, 3, 4, 5].map(phase => <li><span>Phase</span>{' '}<span>{phase}</span></li>)}
         </ol>
-        <p class="plan-note">Each phase required separate setup and tracking. Site allocations within the five phases are not shown.</p>
+        <p class="plan-note">Each phase required separate setup and tracking. Plant allocations within the five phases are not shown.</p>
       </div>
       <div class="plan-group plan-adopted">
         <p class="plan-label">The rollout we used: two phases</p>
         <div class="adopted-blocks">
           <div class="block">
             <h4>Pilot</h4>
-            <p class="count">3 sites</p>
+            <p class="count">3 plants</p>
             <Dots count={3} />
             <p class="purpose">Test the review process</p>
           </div>
           <div class="block">
-            <h4>Remaining sites</h4>
-            <p class="count">12 sites</p>
+            <h4>Remaining plants</h4>
+            <p class="count">12 plants</p>
             <Dots count={12} />
             <p class="purpose">Use the process established in the pilot</p>
           </div>
@@ -66,7 +66,7 @@ import RowsFigure from '../../../components/RowsFigure.astro';
       </div>
     </FigurePanel>
 
-    <div class="prose rollout-tradeoff"><p>Fewer phases reduced repeated setup, but reviewing 12 sites together increased the coordination needed at one time. I paired the proposal with a pilot and common reporting so the team could track progress and problems across sites.</p></div>
+    <div class="prose rollout-tradeoff"><p>Fewer phases reduced repeated setup, but reviewing 12 plants together increased the coordination needed at one time. I paired the proposal with a pilot and common reporting so the team could track progress and problems across plants.</p></div>
   </section>
 
   <section id="review-workflow" aria-labelledby="review-workflow-title">
@@ -76,7 +76,7 @@ import RowsFigure from '../../../components/RowsFigure.astro';
       <p>When written reviews stopped progressing, we worked through the information in meetings with groups within each plant. Questions about recorded fluids, temperatures, and operating conditions gave those sessions a concrete focus.</p>
     </div>
     <RowsFigure id="audiences-figure" title="Two constraints that shaped the review" layout="split" items={[
-      { heading: 'Limited local records', detail: 'Put site validation first, then research unresolved equipment-data gaps.' },
+      { heading: 'Limited local records', detail: 'Put plant validation first, then research unresolved equipment-data gaps.' },
       { heading: 'Written reviews stalled', detail: 'Work through the questions in meetings with the relevant plant groups.' },
     ]} caption="Summary of review decisions described in this account. Internal records and review templates are not reproduced." />
   </section>
@@ -93,7 +93,7 @@ import RowsFigure from '../../../components/RowsFigure.astro';
   <section id="outcome" aria-labelledby="outcome-title">
     <h2 class="section-title" id="outcome-title">A completed migration</h2>
     <div class="prose">
-      <p>We completed the migration across 15 sites. As program manager, I was responsible for the rollout proposal, the records-review process, progress reporting and coordination between site teams, engineering specialists and leadership.</p>
+      <p>We completed the migration across 15 plants. As program manager, I was responsible for the rollout proposal, the records-review process, progress reporting and coordination between site teams, engineering specialists and leadership.</p>
     </div>
   </section>
 </Story>

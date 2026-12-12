@@ -3,7 +3,7 @@
 export const person = {
   name: 'Vignesh Mayandia Chandran',
   description:
-    'Business strategy, operations and applied AI, with more than five years at Dow. MBA and MS in Business Analytics from George Washington University, completed in May 2026. Work includes leading a program that moved 15 manufacturing sites onto a new maintenance system, market-entry and growth recommendations, and an AI prototype that estimates dinner demand for restaurant managers. Former president of the Graduate Consulting Club.',
+    'Business strategy, operations and applied AI, with more than five years at Dow. MBA and MS in Business Analytics from George Washington University, completed in May 2026. Work includes leading a program that moved 15 manufacturing plants onto a new maintenance system, market-entry and growth recommendations, and an AI prototype that estimates dinner demand for restaurant managers. Former president of the Graduate Consulting Club.',
   sameAs: ['https://www.linkedin.com/in/vignesh-mc/', 'https://github.com/vigneshmc7'],
   alumniOf: ['George Washington University'],
 };
