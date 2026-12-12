@@ -30,12 +30,12 @@ export const resume = {
       date: 'Oct 2021 – Apr 2024',
       role: 'Technical Program Manager | Senior Mechanical Engineer',
       bullets: [
-        'Led a compliance-driven program moving inspection records, risk ratings and schedules for 30K assets at 15 global sites into one system, building the review templates each site used and delivering $3M in cost avoidance',
-        'Partnered with vendor and IT teams to build a template that generates inspection drawings straight from 3D plant models, so plants halved drawing effort and saved $100K in year 1',
-        'Restructured leadership\'s 5-phase rollout into 2 phases, a 3-site pilot and then the other 12 sites at once, so the program cut 300 duplicate tracking workbooks and finished 1 year early',
-        'Aligned 50 stakeholders across 3 decision levels without formal authority, using weekly meetings, 60 milestone reviews, and risk reports tailored to each audience to keep all 15 independently run sites on schedule',
-        'Standardized 160K equipment files across 14 plants into one folder structure and naming convention, coordinating 6 engineers to classify about 100 file types and applying every change in one scripted pass',
-        'Grew the internal project pipeline 40% by publishing quarterly newsletters and targeted newsflashes that explained technical results in business terms to site leaders weighing new projects',
+        'Led the rollout of enterprise inspection planning software across 15 global plants, covering condition, failure risk and next inspection date for 30K equipment items, and delivering $3M in cost avoidance',
+        'Redesigned leadership\'s 5-phase plan into 2 phases, a 3-plant pilot and then the other 12 plants at once, so the program cut 300 duplicate tracking workbooks and finished 1 year early',
+        'Secured buy-in from 50 stakeholders across 3 decision levels without formal authority, using weekly meetings, 60 milestone reviews and audience-specific progress reports, keeping all 15 plants committed through go-live',
+        'Spearheaded a cross-functional effort to generate inspection drawings automatically from 3D plant models, so plants halved drawing effort and saved $100K a year',
+        'Directed 6 engineers to standardize 160K equipment records that each plant kept differently, so they were searchable and ready for the inspection software deployment',
+        'Published quarterly newsletters and targeted updates explaining technical results in business terms to operations executives, which showed what the team could deliver and grew the internal project pipeline 40%',
       ],
     },
     {
@@ -43,10 +43,10 @@ export const resume = {
       date: 'Dec 2018 – Sep 2021',
       role: 'Mechanical Engineer | Risk Analyst',
       bullets: [
-        'Analyzed equipment risk across 6 manufacturing sites using inspection histories and process data, steering maintenance toward the highest-risk assets and avoiding $1M in downtime losses',
-        'Redesigned the data workflow for review sessions with site experts, condensing each asset\'s 50 fields into 3 linked MS Access screens so busy experts could finish every session on schedule',
-        'Resolved a backlog of 10K evidence files from a boiler-failure investigation in 1 week against a 2-month estimate by scripting the 80% of files that followed a pattern and checking the rest by hand',
-        'Persuaded a resistant cross-functional team to revalidate SAP process data that contradicted field conditions after winning the project manager\'s backing with documented mismatches',
+        'Analyzed equipment risk across 6 plants using inspection histories and process data, steering maintenance toward the highest-risk assets and avoiding $1M in downtime losses',
+        'Designed a faster review workflow for subject matter experts, cutting each equipment review by a third and freeing their hours for the most critical assets',
+        'Organized 10K evidence files for an urgent boiler-failure investigation by scripting the 80% that followed a pattern and hand-checking the rest, and finished in 1 week against a 2-month estimate',
+        'Persuaded a resistant team to recheck plant records that didn\'t match conditions on site, using documented mismatches to win the project manager\'s backing before flawed data drove maintenance spend',
         'Trained 10 engineers in every stage of the team\'s work, from collecting technical data to leading meetings with site teams, through hands-on coaching and playbooks so new hires worked independently within a quarter',
       ],
     },
@@ -55,12 +55,12 @@ export const resume = {
     {
       title: 'Strategy Consultant, Energy Client (MBA Consulting Practicum)',
       date: 'Jan 2025 – May 2025',
-      text: 'Structured a $500M market-entry decision for a $3B LNG operator across 6 Middle East and Africa markets, modeling 12 sensitivity cases on pricing, capex, and regulatory delay to set go/no-go thresholds and recommend 2 priority markets to client executives',
+      text: 'Structured a $500M market-entry decision for a $3B LNG operator across 6 Middle East and Africa markets, modeling 12 sensitivity cases on pricing, capex and regulatory delay to set go/no-go thresholds and recommend 2 priority markets to client executives',
     },
     {
       title: 'Strategy Consultant, IT Client (Pro bono)',
       date: 'Jan 2025 – May 2025',
-      text: 'Developed a market-expansion strategy for an IT and engineering staffing firm moving into project-based delivery, assessing its competitive position, talent pool, and nonprofit partnerships to guide a $1M investment across 5 growth areas',
+      text: 'Developed a market-expansion strategy for an IT and engineering staffing firm moving into project-based delivery, assessing its competitive position, talent pool and nonprofit partnerships to guide a $1M investment across 5 growth areas',
     },
   ],
   projects: [
@@ -81,9 +81,9 @@ export const resume = {
     },
   ],
   skills: [
-    { label: 'Technical Skills', text: 'SQL, Python, MS Excel (advanced), Power BI, Tableau, MS Access, Git/GitHub, Jira, Confluence, SAP, GE-APM' },
+    { label: 'Technical Skills', text: 'SQL, Python, MS Excel (advanced), Power BI, Tableau, Git/GitHub, Jira, Confluence, SAP, GE-APM' },
     { label: 'AI Proficiency', text: 'Claude Code, Codex CLI, Gemini, Workflow Automation, Multi-Agent Orchestration, Rapid Prototyping' },
-    { label: 'Competencies', text: 'Program Management, Project Management, Stakeholder Management, Cross-Functional Collaboration, Executive Communication, Data Analysis, KPI Reporting, Process Improvement, Risk Management, Change Management, Financial Modeling' },
+    { label: 'Competencies', text: 'Program Management, Business Strategy, Stakeholder Management, Cross-Functional Collaboration, Executive Communication, Project Management, KPI Reporting, Process Improvement, Risk Management, Change Management, Financial Modeling' },
     { label: 'Interests', text: 'Avid fantasy book reader: The Wheel of Time by Robert Jordan; Math puzzles; Badminton' },
   ],
 };
